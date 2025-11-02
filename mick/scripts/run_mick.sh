@@ -10,8 +10,8 @@ do
             do
                 python run.py \
                 --dataset $dataset \
-                --logger_name 'shark' \
-                --method 'shark' \
+                --logger_name 'mick' \
+                --method 'mick' \
                 --data_mode 'binary-class' \
                 --train \
                 --save_results \
@@ -20,8 +20,8 @@ do
                 --video_feats_path 'video_feats.pkl' \
                 --audio_feats_path 'audio_feats.pkl' \
                 --text_backbone 'bert-base-uncased' \
-                --config_file_name 'shark' \
-                --results_file_name 'shark.csv' \
+                --config_file_name 'mick' \
+                --results_file_name 'mick.csv' \
                 --weight_fuse_relation $weight_fuse_relation \
                 --weight_fuse_visual_comet $weight_fuse_visual_comet
             done

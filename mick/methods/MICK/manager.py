@@ -9,9 +9,9 @@ from transformers import AdamW, get_linear_schedule_with_warmup
 import numpy as np
 from collections import Counter
 
-__all__ = ['SHARK']
+__all__ = ['MICK']
 
-class SHARK:
+class MICK:
 
     def __init__(self, args, data, model):
 

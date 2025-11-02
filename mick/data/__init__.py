@@ -19,7 +19,7 @@ benchmarks = {
             'text': 30, # truth: 26 
             'video': 230, # truth: 225
             'audio': 480, # truth: 477
-            'relation': 30, #for shark method
+            'relation': 30, #for mick method
             'visualcomet': 30,
         },
         'feat_dims':{
